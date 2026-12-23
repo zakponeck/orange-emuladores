@@ -1,6 +1,6 @@
 # Orange Emuladores
 
-Página gratuita de zakponeck con información y descargas directas de Orange GBA, DS, PSP, NES+SNES, Arcade, Multi y Retro Tab.
+Página gratuita de zakponeck con información y descargas directas de Orange GBA, DS, PSP, NES+SNES, Arcade y Multi.
 
 Sin ROMs ni BIOS. Publicada gratis con GitHub Pages, sin dominio de pago.
 
