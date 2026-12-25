@@ -12,7 +12,7 @@ Sin ROMs ni BIOS. Publicada gratis con GitHub Pages, sin dominio de pago.
 | Orange GBA | v1.34 | 13.8 MB (14,440,176 bytes) | Android 7+ | [APK](https://github.com/zakponeck/orange-gba/releases/download/v1.34/Orange-GBA-v1.34.apk) |
 | Orange DS | v2.25 | 8.3 MB (8,701,566 bytes) | Android 8+ | [APK](https://github.com/zakponeck/orange-ds/releases/download/v2.25/Orange-DS-v2.25.apk) |
 | Orange PSP | v1.4.6 | 45.2 MB (47,396,799 bytes) | Android 5+ | [APK](https://github.com/zakponeck/orange-psp/releases/download/v1.4.6/Orange-PSP-v1.4.6.apk) |
-| Orange NES+SNES | v1.5.7 | 16.3 MB (17,098,302 bytes) | Android 7+ | [APK](https://github.com/zakponeck/orange-nes-snes/releases/download/v1.5.7/Orange-NES-SNES-v1.5.7.apk) |
+| Orange NES+SNES | v1.5.8 | 16.3 MB (17,098,302 bytes) | Android 7+ | [APK](https://github.com/zakponeck/orange-nes-snes/releases/download/v1.5.8/Orange-NES-SNES-v1.5.8.apk) |
 | Orange Arcade | v1.6.2 | 71.4 MB (74,835,376 bytes) | Android 7+ | [APK](https://github.com/zakponeck/orange-arcade/releases/download/v1.6.2/Orange-Arcade-v1.6.2.apk) |
 | Orange PS1 | v1.6.0 | 2.3 MB (2,421,909 bytes) | Android 7+ | [APK](https://github.com/zakponeck/orange-ps1/releases/download/v1.6.0/Orange-PS1-v1.6.0.apk) |
 | Orange N64 | v1.2.1 | 13.9 MB (14,603,512 bytes) | Android 7+, OpenGL ES 3 | [APK](https://github.com/zakponeck/orange-n64/releases/download/v1.2.1/Orange-N64-v1.2.1.apk) |
